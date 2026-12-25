@@ -1,0 +1,16 @@
+segmento,tramo_ltv,casos,lgd
+Hipotecario,< 60%,94,0.071481
+Hipotecario,60-80%,181,0.134495
+Hipotecario,80-100%,183,0.223514
+Hipotecario,100-120%,110,0.265780
+Hipotecario,>= 120%,0,
+Pyme,< 60%,74,0.162222
+Pyme,60-80%,84,0.299638
+Pyme,80-100%,65,0.395214
+Pyme,100-120%,78,0.470145
+Pyme,>= 120%,40,0.484278
+Vehicular,< 60%,0,
+Vehicular,60-80%,132,0.265854
+Vehicular,80-100%,168,0.355651
+Vehicular,100-120%,157,0.395365
+Vehicular,>= 120%,0,
